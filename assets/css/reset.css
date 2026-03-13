@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 62.5%;
+    padding: 0;
+}
+
+body{
+    font-family: Archivo, Arial, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    color: black;
+
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
